@@ -1,0 +1,22 @@
+{"level":"info","message":"log","timestamp":"2026-12-11 09:15:16"}
+
+{"level":"info","message":"log","timestamp":"2026-12-11 12:21:32"}
+{"level":"info","message":"Get/students - adatbázis lekérve","timestamp":"2026-12-11 12:21:47"}
+{"level":"info","message":"post/student/ - már van elem ilyen ID-vel:0","timestamp":"2026-12-11 12:21:56"}
+{"level":"info","message":"Get/students - adatbázis lekérve","timestamp":"2026-12-11 12:22:24"}
+{"level":"info","message":"post/student2/ - Sikeres feltöltés: [object Object]","timestamp":"2026-12-11 12:22:33"}
+{"level":"info","message":"log","timestamp":"2026-12-11 12:25:18"}
+{"level":"info","message":"post/student/ - már van elem ilyen ID-vel:1","timestamp":"2026-12-11 12:25:33"}
+{"level":"info","message":"Get/students - adatbázis lekérve","timestamp":"2026-12-11 12:34:50"}
+{"level":"info","message":"put/student2/id - Elem nem létezik","timestamp":"2026-12-11 12:34:58"}
+{"level":"info","message":"Get/students - adatbázis lekérve","timestamp":"2026-12-11 12:35:17"}
+{"level":"info","message":"put/student2/id - Hiányzó/Extra elemek: Elementos adicionales: function toString() { [native code] }","timestamp":"2026-12-11 12:35:38"}
+{"level":"info","message":"put/student2/id - Hiányzó/Extra elemek: Elementos adicionales: function toString() { [native code] }","timestamp":"2026-12-11 12:35:56"}
+{"level":"info","message":"put/student2/id - Hiányzó/Extra elemek: Elementos adicionales: function toString() { [native code] }","timestamp":"2026-12-11 12:36:02"}
+{"level":"info","message":"put/student2/id - Sikeres változtatás: [object Object]","timestamp":"2026-12-11 12:36:27"}
+{"level":"info","message":"Get/students - adatbázis lekérve","timestamp":"2026-12-11 12:36:40"}
+{"level":"info","message":"Get/students - adatbázis lekérve","timestamp":"2026-12-11 12:37:08"}
+{"level":"info","message":"put/student2/id - Elem nem létezik","timestamp":"2026-12-11 12:37:19"}
+{"level":"info","message":"put/student2/id - Hiányzó/Extra elemek: Elementos adicionales: id","timestamp":"2026-12-11 12:37:35"}
+{"level":"info","message":"put/student2/id - Sikeres változtatás: [object Object]","timestamp":"2026-12-11 12:37:47"}
+{"level":"info","message":"Get/students - adatbázis lekérve","timestamp":"2026-12-11 12:37:57"}
